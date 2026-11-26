@@ -527,3 +527,30 @@ footer {
         padding: 25px;
     }
 }
+/* DEVELOPER CREDIT */
+
+.developer-credit {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+}
+
+.developer-credit span,
+.developer-credit small {
+    color: #B69B7D;
+}
+
+.developer-credit a {
+    color: #F8F6F2;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.developer-credit a:hover {
+    color: #B69B7D;
+    text-decoration: underline;
+}
